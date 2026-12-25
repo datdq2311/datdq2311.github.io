@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="badge" x2=".8" y2="1"><stop stop-color="#c8f3dc"/><stop offset="1" stop-color="#72c9a3"/></linearGradient>
+    <linearGradient id="star" x2=".8" y2="1"><stop stop-color="#ffe0a2"/><stop offset="1" stop-color="#ff925c"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#263653" stop-opacity=".25"/><stop offset="1" stop-color="#263653" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="32" cy="54" rx="28" ry="7" fill="url(#shadow)"/>
+  <path d="M12 24q0-7 7-10l20-5q7-1 10 6l5 23q1 8-7 11l-22 6q-7 1-10-6Z" fill="#409c7c" stroke="#37846b" stroke-linejoin="round"/>
+  <path d="M10 22q-1-7 7-10l21-5q8-1 10 7l5 23q1 7-7 10l-22 6q-7 1-9-7Z" fill="url(#badge)" stroke="#65b28d"/>
+  <path d="m30 18 4 9 10 1q3 0 1 3l-8 7 1 9q0 3-3 2l-8-5-8 5q-3 1-2-2l2-10-6-6q-2-3 2-4l10-2 4-8q1-3 3 1Z" fill="#d56b40" stroke="#bd5938" stroke-linejoin="round"/>
+  <path d="m29 16 4 9 10 1q3 0 1 3l-8 7 1 9q0 3-3 2l-8-5-8 5q-3 1-2-2l2-10-6-6q-2-3 2-4l10-2 4-8q1-3 3 1Z" fill="url(#star)" stroke="#e5804d" stroke-linejoin="round"/>
+  <path d="m25 21 3-5m-12 12 6-1" fill="none" stroke="#fff1c9" stroke-width="2" stroke-linecap="round"/>
+</svg>
